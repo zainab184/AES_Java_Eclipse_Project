@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: aes-securelab
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
